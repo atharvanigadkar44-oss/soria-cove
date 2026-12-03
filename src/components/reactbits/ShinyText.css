@@ -1,0 +1,27 @@
+.shiny-text {
+  display: inline-block;
+  background-size: 200% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: reactbits-shine var(--shine-duration, 4.5s) linear infinite;
+}
+
+.shiny-text.disabled {
+  animation: none;
+}
+
+@keyframes reactbits-shine {
+  0% {
+    background-position: 100% center;
+  }
+  100% {
+    background-position: -100% center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shiny-text {
+    animation: none;
+  }
+}

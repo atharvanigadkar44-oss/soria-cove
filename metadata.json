@@ -1,0 +1,6 @@
+{
+  "name": "Soraia Cove Sanctuary & Spa",
+  "description": "An ultra-luxury tropical beach resort sanctuary offering private beachfront pool villas, coastal fine dining, and botanical rainforest wellness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

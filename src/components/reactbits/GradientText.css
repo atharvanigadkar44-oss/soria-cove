@@ -1,0 +1,33 @@
+.animated-gradient-text {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 0.75rem;
+}
+
+.gradient-text-content {
+  display: inline-block;
+  background-size: 300% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: reactbits-gradient-shift var(--gradient-speed, 8s) ease infinite;
+}
+
+@keyframes reactbits-gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gradient-text-content {
+    animation: none;
+  }
+}

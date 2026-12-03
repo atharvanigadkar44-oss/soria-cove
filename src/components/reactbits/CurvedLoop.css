@@ -1,0 +1,14 @@
+.curved-loop-jacket {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  overflow: hidden;
+  user-select: none;
+}
+
+.curved-loop-svg {
+  width: 100%;
+  overflow: hidden;
+  display: block;
+}
